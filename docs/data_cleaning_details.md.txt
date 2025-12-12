@@ -1,0 +1,9 @@
+Data Cleaning Summary
+
+Converted multiple columns to their appropriate data types (date, numeric, text).
+
+Identified and handled missing or inconsistent values.
+
+Standardized formatting across key fields (prices, dates, categories).
+
+Split the original category field into five separate columns for better analysis and modeling.

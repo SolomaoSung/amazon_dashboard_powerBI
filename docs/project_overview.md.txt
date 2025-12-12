@@ -1,0 +1,3 @@
+The goal of this project is to enhance my Power BI expertise by analyzing an Amazon products dataset sourced from Kaggle.
+This project covers the full data workflow, including data cleaning, transformation, modeling, visualization design, and exploratory analysis.
+The main objective is to understand pricing behavior, discount patterns, customer ratings, review volume, and category distribution while practicing professional reporting techniques.

@@ -1,0 +1,1 @@
+This project was created to enhance my Power BI skills using an Amazon dataset obtained from Kaggle. It covers the full workflow, from data cleaning and transformation to data modeling, DAX calculations, and visual analysis
